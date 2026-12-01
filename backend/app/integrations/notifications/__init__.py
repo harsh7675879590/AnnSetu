@@ -1,0 +1,1 @@
+﻿"""notifications integration adapter."""
