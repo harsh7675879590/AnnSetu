@@ -5,9 +5,8 @@ from typing import Any
 
 from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
-from jose import JWTError
 
-from app.core.security import decode_access_token
+from app.core.security import JWTError, decode_access_token
 
 bearer_scheme = HTTPBearer(auto_error=False)
 
