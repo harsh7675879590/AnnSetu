@@ -9,6 +9,7 @@ from app.core.config import settings
 from app.database.base import Base
 
 # Import all ORM models so Base.metadata discovers every table
+from app.database import audit as _audit_models  # noqa: F401
 from app.modules.ai_engine import models as _ai_models  # noqa: F401
 from app.modules.donations import models as _donation_models  # noqa: F401
 from app.modules.inventory import models as _inventory_models  # noqa: F401
