@@ -17,3 +17,11 @@ src = ["backend/app", "backend/tests", "ml"]
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
 ignore = ["E501"]
+
+[tool.pyright]
+pythonVersion = "3.12"
+extraPaths = ["backend"]
+venvPath = "backend"
+venv = ".venv"
+reportMissingImports = "warning"
+
