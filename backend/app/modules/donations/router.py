@@ -1,4 +1,4 @@
-﻿"""API router for the donations and meal credits module."""
+"""API router for the donations and meal credits module."""
 
 import uuid
 from typing import Any

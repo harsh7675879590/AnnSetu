@@ -1,4 +1,4 @@
-﻿"""API router for the users module."""
+"""API router for the users module."""
 
 import uuid
 from typing import Any

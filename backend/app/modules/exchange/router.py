@@ -1,4 +1,4 @@
-﻿"""API router for the EcoSous B2B exchange module."""
+"""API router for the EcoSous B2B exchange module."""
 
 from typing import Any
 

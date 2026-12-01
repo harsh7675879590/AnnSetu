@@ -1,4 +1,4 @@
-﻿"""API router for the analytics module."""
+"""API router for the analytics module."""
 
 from typing import Any
 

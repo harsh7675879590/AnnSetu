@@ -1,4 +1,4 @@
-﻿"""API router for the marketplace (food listings) module."""
+"""API router for the marketplace (food listings) module."""
 
 import uuid
 from typing import Any

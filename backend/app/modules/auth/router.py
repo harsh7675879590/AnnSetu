@@ -1,4 +1,4 @@
-﻿"""API router for the auth module."""
+"""API router for the auth module."""
 
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session

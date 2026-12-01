@@ -1,4 +1,4 @@
-﻿"""API router for the inventory module."""
+"""API router for the inventory module."""
 
 import uuid
 from typing import Any

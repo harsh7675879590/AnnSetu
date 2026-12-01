@@ -1,4 +1,4 @@
-﻿"""API router for the AI engine module."""
+"""API router for the AI engine module."""
 
 import uuid
 from datetime import date
