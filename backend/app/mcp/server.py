@@ -1,8 +1,11 @@
-"""FastMCP server exposing read-only and advisory tools for AnnSetu agents."""
+"""MCP server exposing read-only and advisory tools for AnnSetu agents."""
 
-from mcp.server.fastmcp import FastMCP
+try:
+    from mcp.server.mcpserver import MCPServer
+except ImportError:
+    from mcp.server.fastmcp import FastMCP as MCPServer  # type: ignore[import-not-found]
 
-mcp = FastMCP("AnnSetu Assistant")
+mcp = MCPServer("AnnSetu Assistant")
 
 
 @mcp.tool()
